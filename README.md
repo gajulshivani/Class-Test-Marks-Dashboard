@@ -101,6 +101,17 @@ src="https://github.com/user-attachments/assets/57400511-cb66-4e9c-8fef-b115e246
 
 ---
 
+
+## 👤 Author
+
+**Your Name:** Shivani Gajul
+
+📧 Email: gajulshivani88@gmail.com
+
+🔗 GitHub: https://github.com/gajulshivani
+
+
+
 ---
 
 <div align="center">
@@ -113,10 +124,3 @@ src="https://github.com/user-attachments/assets/57400511-cb66-4e9c-8fef-b115e246
 
 </div>
 ---
-## 👤 Author
-
-**Your Name:** Shivani Gajul
-
-📧 Email: gajulshivani88@gmail.com
-
-🔗 GitHub: https://github.com/gajulshivani
