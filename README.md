@@ -1,161 +1,92 @@
 <div align="center">
 
-# 📊 Class Test Marks Dashboard
+# 🎓 Class Test Marks Dashboard
 
-### 🎓 Track Performance • Analyze Progress • Achieve Excellence
-
-<p>
-Transform raw marks into meaningful insights with a modern React-powered dashboard designed for students, teachers, and educational institutions.
-</p>
+### 📊 Simple Student Marks Management System
 
 <p>
-<img src="https://img.shields.io/badge/React-Frontend-blue?style=for-the-badge&logo=react">
-<img src="https://img.shields.io/badge/Dashboard-Analytics-success?style=for-the-badge">
-<img src="https://img.shields.io/badge/Responsive-UI-orange?style=for-the-badge">
+A basic React application for managing and displaying student test marks in an interactive dashboard.
 </p>
+
+<img src="https://img.shields.io/badge/React-JS-blue?style=for-the-badge&logo=react">
+<img src="https://img.shields.io/badge/Project-Beginner-green?style=for-the-badge">
+<img src="https://img.shields.io/badge/UI-Responsive-orange?style=for-the-badge">
 
 </div>
 
 ---
 
-## 🚀 Overview
+## 🚀 Project Overview
 
-The **Class Test Marks Dashboard** is an interactive academic analytics platform built using React. It helps educators and students monitor performance, analyze results, identify improvement areas, and visualize academic progress through intuitive charts and statistics.
+The **Class Test Marks Dashboard** is a beginner-friendly React project that allows users to add student names and marks, view student records in attractive cards, calculate grades automatically, and manage student data through a simple interface.
 
-> ✨ "Every Mark Tells a Story. Every Insight Builds Success."
+This project demonstrates the fundamentals of React including:
+
+- State Management
+- Event Handling
+- Dynamic Rendering
+- Conditional Rendering
+- Form Handling
+- Component-Based UI Design
 
 ---
 
-## 🌟 Key Features
+## ✨ Features
 
-### 📈 Interactive Analytics
-- Dynamic charts and graphs
+### 👨‍🎓 Add Student Records
+- Enter student name
+- Enter marks
+- Add records dynamically
+
+### 📊 Marks Display
+- Student details displayed in cards
+- Marks shown clearly for each student
+
+### 🏆 Automatic Grade Calculation
+Grades are assigned based on marks:
+
+| Marks Range | Grade |
+|------------|--------|
+| 90+ | A+ |
+| 75-89 | A |
+| 60-74 | B |
+| 40-59 | C |
+| Below 40 | Fail |
+
+### 📈 Progress Bar
 - Visual representation of student performance
-- Easy-to-understand insights
+- Easy understanding of marks level
 
-### 👨‍🎓 Student Performance Tracking
-- Monitor individual student progress
-- Compare test scores across multiple assessments
-- Track academic growth over time
+### 🗑️ Delete Records
+- Remove student entries instantly
 
-### 🏆 Top Performer Recognition
-- Identify high-performing students
-- Highlight outstanding achievements
-- Encourage healthy competition
-
-### 📚 Subject-Wise Analysis
-- Analyze performance by subject
-- Detect strengths and weaknesses
-- Support targeted improvement plans
-
-### 🔍 Smart Search & Filtering
-- Quickly locate student records
-- Filter by class, subject, or score range
-- Simplified data management
-
-### 📱 Fully Responsive Design
-- Mobile-friendly interface
-- Tablet and desktop support
-- Smooth user experience across all devices
+### 🎨 Modern UI
+- Gradient background
+- Card-based layout
+- Responsive design
+- Clean and user-friendly interface
 
 ---
 
-## 🎯 Project Objectives
+## 🛠️ Technologies Used
 
-- Simplify academic performance monitoring
-- Provide meaningful insights through data visualization
-- Improve decision-making for educators
-- Help students track and improve their results
-- Create a modern and engaging dashboard experience
-
----
-
-## 📊 Dashboard Highlights
-
-| Feature | Description |
-|----------|-------------|
-| 👨‍🎓 Total Students | View total student count |
-| 📈 Average Score | Monitor class average performance |
-| 🏆 Top Performers | Identify highest scorers |
-| 📚 Subject Analysis | Compare subject-wise results |
-| 📅 Test History | Review previous test records |
-| 🔥 Performance Trends | Analyze growth over time |
-
----
-
-## 🛠️ Technology Stack
-
-### Frontend
 - React.js
+- JavaScript (ES6)
 - HTML5
 - CSS3
-- JavaScript (ES6+)
-
-### Data Visualization
-- Chart.js / Recharts
-
-### Styling
-- CSS Modules
-- Responsive Design
-- Modern UI Components
 
 ---
 
-## ✨ Why Choose This Dashboard?
-
-✅ Clean and Modern Interface
-
-✅ Fast and Responsive Performance
-
-✅ Interactive Data Visualization
-
-✅ Easy Navigation
-
-✅ Real-Time Insights
-
-✅ Student-Centric Design
-
-✅ Academic Progress Tracking
-
----
-
-## 🎨 UI Highlights
-
-- Modern Dashboard Layout
-- Beautiful Statistics Cards
-- Animated Components
-- Interactive Charts
-- Smooth User Experience
-- Mobile Responsive Design
-
----
-
-## 🚀 Future Enhancements
-
-- 🔐 User Authentication
-- ☁️ Cloud Database Integration
-- 📄 PDF Report Generation
-- 📧 Email Notifications
-- 📊 Advanced Analytics
-- 🌙 Dark Mode Support
-- 📱 Progressive Web App (PWA)
-
----
-
-## 📸 Dashboard Preview
+## 📂 Project Structure
 
 ```text
-📊 Total Students      📈 Average Score
-🏆 Top Performers      📚 Subject Analysis
-
-──────────────────────────────
-
-📈 Performance Chart
-
-──────────────────────────────
-
-📋 Student Marks Table
-
-──────────────────────────────
-
-🔥 Performance Insights
+src/
+│
+├── components/
+├── App.js
+├── App.css
+├── index.js
+│
+public/
+package.json
+README.md<img width="1915" height="962" alt="Screenshot 2026-03-23 201049" src="https://github.com/user-attachments/assets/57400511-cb66-4e9c-8fef-b115e246e234" />
