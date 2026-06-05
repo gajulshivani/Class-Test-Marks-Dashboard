@@ -101,6 +101,18 @@ src="https://github.com/user-attachments/assets/57400511-cb66-4e9c-8fef-b115e246
 
 ---
 
+---
+
+<div align="center">
+
+<h3>🎓 Class Test Marks Dashboard</h3>
+
+<p><i>Track Marks • Monitor Performance • Learn React</i></p>
+
+<p>⭐ Star this repository if you found it useful!</p>
+
+</div>
+---
 ## 👤 Author
 
 **Your Name:** Shivani Gajul
