@@ -92,12 +92,8 @@ package.json
 README.md<img width="1915" height="962" alt="Screenshot 2026-03-23 201049" src="https://github.com/user-attachments/assets/57400511-cb66-4e9c-8fef-b115e246e234" />
 
 ---
-
-<h2 align="center">👤 Author</h2>
-
-<div align="center">
-
-<p><b>Shivani Gajul</b></p>
+## 👤 Author
+Shivani Gajul
 
 <p>📧 Email: gajulshivani88@gmail.com</p>
 
@@ -112,10 +108,10 @@ README.md<img width="1915" height="962" alt="Screenshot 2026-03-23 201049" src="
 
 <div align="center">
 
-### 🎓 Class Test Marks Dashboard
+<h3>🎓 Class Test Marks Dashboard</h3>
 
-#### "Track Marks • Monitor Performance • Learn React"
+<p><i>Track Marks • Monitor Performance • Learn React</i></p>
 
-⭐ Star this repository if you found it useful!
+<p>⭐ Star this repository if you found it useful!</p>
 
 </div>
