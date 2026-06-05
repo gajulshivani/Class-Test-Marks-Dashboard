@@ -89,29 +89,22 @@ src/
 │
 public/
 package.json
-README.md<img width="1915" height="962" alt="Screenshot 2026-03-23 201049" src="https://github.com/user-attachments/assets/57400511-cb66-4e9c-8fef-b115e246e234" />
+README.md
+```
 
 ---
+
+## 📸 Project Screenshot
+
+<img width="1915" height="962" alt="Screenshot"
+src="https://github.com/user-attachments/assets/57400511-cb66-4e9c-8fef-b115e246e234" />
+
+---
+
 ## 👤 Author
-Shivani Gajul
 
-<p>📧 Email: gajulshivani88@gmail.com</p>
+**Your Name:** Shivani Gajul
 
-<p>
-🔗 GitHub:
-<a href="https://github.com/gajulshivani">github.com/gajulshivani</a>
-</p>
+📧 Email: gajulshivani88@gmail.com
 
-</div>
-
----
-
-<div align="center">
-
-<h3>🎓 Class Test Marks Dashboard</h3>
-
-<p><i>Track Marks • Monitor Performance • Learn React</i></p>
-
-<p>⭐ Star this repository if you found it useful!</p>
-
-</div>
+🔗 GitHub: https://github.com/gajulshivani
